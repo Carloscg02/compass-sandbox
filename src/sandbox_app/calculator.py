@@ -1,0 +1,8 @@
+"""Simple calculator utilities for testing autonomous SDD cycles."""
+
+from __future__ import annotations
+
+
+def add(a: float, b: float) -> float:
+    """Return the sum of two numbers."""
+    return a + b

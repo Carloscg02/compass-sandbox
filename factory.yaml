@@ -1,0 +1,19 @@
+commands:
+  worktree_setup_cmd: "ln -sfn /home/factory/.venv .venv"
+  test_cmd: ".venv/bin/pytest -q"
+  lint_cmd: ".venv/bin/ruff check src tests"
+
+risk_policy:
+  auto_merge_low_risk: false
+  protected_paths:
+    - "AGENTS.md"
+    - "pyproject.toml"
+    - ".github/"
+  max_diff_lines: 150
+
+delivery:
+  enabled: false
+  remote: "origin"
+  draft_on_high_risk: true
+  merge_method: "squash"
+  delete_branch_on_merge: true
