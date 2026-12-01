@@ -1,3 +1,3 @@
 # Handoff: `compass-sandbox`
-- **Estado Actual**: Repositorio sandbox inicializado para pruebas piloto VPS.
-- **Siguiente Paso**: Recibir la primera tarea de prueba desde Telegram o CLI.
+- **Estado Actual**: Historial de cálculos persistente en JSON (ver ADR 0001), con `Calculator` y `CalculationHistory`.
+- **Siguiente Paso**: Ampliar operaciones del calculador si se solicitan, reutilizando el historial persistente.
