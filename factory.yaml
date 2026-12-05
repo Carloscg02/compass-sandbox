@@ -3,7 +3,7 @@ commands:
   test_cmd: .venv/bin/pytest -q
   lint_cmd: .venv/bin/ruff check src tests
 risk_policy:
-  auto_merge_low_risk: false
+  auto_merge_low_risk: true
   protected_paths:
   - AGENTS.md
   - pyproject.toml
