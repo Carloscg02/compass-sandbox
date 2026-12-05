@@ -16,3 +16,8 @@ def subtract(a: float, b: float) -> float:
 def multiply(a: float, b: float) -> float:
     """Return the product of two numbers."""
     return a * b
+
+
+def power(base: float, exp: float) -> float:
+    """Return base raised to the power exp."""
+    return base**exp
