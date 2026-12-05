@@ -6,4 +6,4 @@ Paquete Python minimalista en `src/sandbox_app/` para pruebas piloto de `compass
 ## 2. Verification Commands
 - **Unit & Integration Tests (In-Loop TDD)**: `.venv/bin/pytest -q`
 - **Static / Lint Gate**: `.venv/bin/ruff check src tests`
-- **E2E / Browser UI Tests (Optional)**: `N/A`
+- **E2E / Browser UI Tests (Optional)**: `.venv/bin/python -m sandbox_app.smoke`
