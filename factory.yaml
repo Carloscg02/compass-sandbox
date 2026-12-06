@@ -1,7 +1,7 @@
 commands:
-  worktree_setup_cmd: ln -sfn /home/factory/.venv .venv
-  test_cmd: .venv/bin/pytest -q
-  lint_cmd: .venv/bin/ruff check src tests
+  worktree_setup_cmd: "N/A"
+  test_cmd: pytest -q
+  lint_cmd: ruff check src tests
 risk_policy:
   auto_merge_low_risk: true
   protected_paths:
